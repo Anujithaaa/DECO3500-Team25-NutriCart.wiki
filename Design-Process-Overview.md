@@ -60,7 +60,7 @@ Small, qualitative samples. Earlier sessions were one-on-one and sometimes leadi
 | Aman Kushwaha | Project Management Lead | Plan, charter, task board and stand-up records; Round 1 interviews (×2); app-probe sessions (×5); synthesis; post-stand-up direction; evaluation plan; pitch `[confirm/extend]` |
 | James Olbes | Design & Prototyping Lead | Round 1 interview (×1); app-probe session (×1); shadowing session; physical prototypes; backend and Expo Cart Unit (v0.1–v0.2); poster `[confirm/extend]` |
 | Anujitha Fernando | Technical & Dev Lead | Round 1 interviews (×2); app-probe session (×1); GitHub repo owner; integration, hosting and multi-device testing of v3 `[confirm/extend]` |
-| Kenan Chu | Documentation & Theory Lead | Round 1 interviews (×2); app-probe sessions (×3); physical Hub sessions (×3); organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
+| Kenan Chu | Documentation & Theory Lead | Round 1 interviews (×2); app-probe sessions (×3); physical Hub sessions (×3); physcial prototypes; interciew protocol synthesis; organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
 
 `[AI use statement per course policy]`
 
