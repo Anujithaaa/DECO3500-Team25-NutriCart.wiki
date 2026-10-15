@@ -62,7 +62,7 @@ Our samples were small, qualitative and mostly people we knew. Early questions w
 | Anujitha Fernando | Set up GitHub repo; integration, hosting and multi-device testing of v3 `[confirm/extend]` |
 | Kenan Chu | Physical prototypes; interview protocol synthesis; personas and user scenarios; organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
 
-Interviews and testing were shared across the team (17+ sessions in total). See [evidence register](https://github.com/Anujithaaa/DECO3500-Team25-NutriCart/wiki/User-Research#6-evidence-register) on user Research for who ran each session.
+Interviews and testing were shared across the team (21 sessions in total). See [evidence register](https://github.com/Anujithaaa/DECO3500-Team25-NutriCart/wiki/User-Research#6-evidence-register) on user Research for who ran each session.
 
 `[AI use statement per course policy]`
 
