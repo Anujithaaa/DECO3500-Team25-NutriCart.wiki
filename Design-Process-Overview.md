@@ -57,10 +57,12 @@ Our samples were small, qualitative and mostly people we knew. Early questions w
 
 | Member | Main contributions |
 |---|---|
-| Aman Kushwaha | Plan, charter, task board and stand-up records; Round 1 interviews (×2); app-probe sessions (×5); synthesis; post-stand-up direction; evaluation plan; pitch `[confirm/extend]` |
-| James Olbes | Round 1 interview (×1); app-probe session (×1); shadowing session; physical prototypes; backend and Expo Cart Unit (v0.1–v0.2); poster `[confirm/extend]` |
-| Anujitha Fernando | Round 1 interviews (×2); app-probe session (×1); GitHub repo owner; integration, hosting and multi-device testing of v3 `[confirm/extend]` |
-| Kenan Chu | Round 1 interviews (×2); app-probe sessions (×3); physical Hub sessions (×3); physical prototypes; interview protocol synthesis; personas and user scenarios; organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
+| Aman Kushwaha | Plan, charter, task board and stand-up records; synthesis; post-stand-up direction; evaluation plan; pitch `[confirm/extend]` |
+| James Olbes | shadowing session; physical prototypes; backend and Expo Cart Unit (v0.1–v0.2); poster `[confirm/extend]` |
+| Anujitha Fernando | Set up GitHub repo; integration, hosting and multi-device testing of v3 `[confirm/extend]` |
+| Kenan Chu | Physical prototypes; interview protocol synthesis; personas and user scenarios; organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
+
+Interviews and testing were shared across the team (17+ sessions in total). See [evidence register](https://github.com/Anujithaaa/DECO3500-Team25-NutriCart/wiki/User-Research#6-evidence-register) on user Research for who ran each session.
 
 `[AI use statement per course policy]`
 
