@@ -4,7 +4,7 @@
 
 ## Summary
 
-We set out to support **healthier grocery choices** for UQ students using social and context-aware technology. Our research showed that this framing missed what students actually struggle with. Price decides most purchases, "healthy" means something different to everyone, and the most useful social influence isn't a feed of friends' meals. It's the everyday coordination of a share house: who needs what, who's going, what's already in the fridge, and who pays.
+From the shared kitchen to the supermarket aisle, we investigated how students living together near UQ St Lucia plan, coordinate and make grocery decisions, and how technology that is aware of the people involved and the moment they’re in could support them. Our research showed what students actually struggle with. Price decides most purchases, and “healthy” means something different to everyone. Most of our participants shopped alone, fitting trips around their own timetables, yet their shopping still overlapped through shared staples, fridge space and the occasional list sent to whoever was going. The most useful social influence isn’t a feed of friends’ meals. It’s the everyday coordination of a student household: who needs what, who’s going, what’s already in the fridge, and who pays.
 
 **NutriCart Hub** is our response: a shared kitchen device for student share houses. Housemates plan together at the **Home Dock**. Whoever goes shopping takes the **Cart Unit** into the store with the household's list, requests and budget. When they re-dock, the shop comes back to the household with a cost split. The social computing is in six moments where more than one housemate takes part, across home and store and across same-time and different-time use (G1–G6 below).
 
@@ -51,7 +51,7 @@ Following Houde and Hill (1997), v3 is an **integration prototype**. It is real 
 `[What visitors did in pairs, notable reactions, any last changes.]`
 
 ### Limitations
-Small, qualitative samples. Earlier sessions were one-on-one and sometimes leading. One household per server. "Already at home" only knows what passed through NutriCart. Deal and location features are simulated.
+Our samples were small, qualitative samples and most of them were people that we knew. Some questions during our earlier sessions were leading and were mainly about our previous topic of "healthier" and "cheaper". In our prototype testing, we explained screens and gave task prompts before asking for their first impressions, so our results show more about usability more than their choices. Almost every session was one on one, so household moments was role-played and not acted out with housemates. We relied on what participants told us rather than in-store observations. The prototype hub and unit were simulated by a team member (Wizard of Oz). Our concept also assumes the people using it record what they buy and use, and we didn't test whether they would keep this up.
 
 ## Who did what
 
@@ -60,7 +60,7 @@ Small, qualitative samples. Earlier sessions were one-on-one and sometimes leadi
 | Aman Kushwaha | Project Management Lead | Plan, charter, task board and stand-up records; Round 1 interviews (×2); app-probe sessions (×5); synthesis; post-stand-up direction; evaluation plan; pitch `[confirm/extend]` |
 | James Olbes | Design & Prototyping Lead | Round 1 interview (×1); app-probe session (×1); shadowing session; physical prototypes; backend and Expo Cart Unit (v0.1–v0.2); poster `[confirm/extend]` |
 | Anujitha Fernando | Technical & Dev Lead | Round 1 interviews (×2); app-probe session (×1); GitHub repo owner; integration, hosting and multi-device testing of v3 `[confirm/extend]` |
-| Kenan Chu | Documentation & Theory Lead | Round 1 interviews (×2); app-probe sessions (×3); physical Hub sessions (×3); physcial prototypes; interciew protocol synthesis; organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
+| Kenan Chu | Documentation & Theory Lead | Round 1 interviews (×2); app-probe sessions (×3); physical Hub sessions (×3); physical prototypes; interview protocol synthesis; personas and user scenarios; organised the research archive and README on GitHub; theory links; WIKI and final PDF `[confirm/extend]` |
 
 `[AI use statement per course policy]`
 
