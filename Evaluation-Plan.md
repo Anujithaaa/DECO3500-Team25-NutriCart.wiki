@@ -27,15 +27,21 @@ The evaluation is **formative**: we want to learn what works, what confuses peop
 | 1 | Back home | B taps Finish; everyone looks at the summary | G6 |
 | 3 | Questions | The 4 questions below | – |
 
-**4 questions** (ask exactly these, in this order):
-1. What was the most useful part? What would you ignore?
-2. When would you just text your housemate instead?
-3. How did the cost split feel: fair, useful or awkward?
-4. Was there anything you wouldn't want your housemates to see?
+**Questions** (ask the main question at each stage; use the follow-up if time allows)
+
+| # | Stage | Ask | Follow-up |
+| - | ----- | --- | --------- |
+| 1 | Planning at the Hub | *"Walk me through how you planned the shop together. What did you do first?"* | *"Was there anything you wanted to do but couldn't find?"* |
+| 2 | Tonight's meal | *"When you opened the recipe, would you trust the 'At home' and 'Need to buy' labels, or still check the fridge yourself?"* | *"Why?"* |
+| 3 | Shopping (Cart Unit) | *"While shopping, what did you look at on the phone, and when?"* | *"Did the budget change anything you picked?"* |
+| 4 | Something goes wrong | *"When the yoghurt was out, how did you work out what to do?"* | *"In real life, when would you just text your housemate instead?"* |
+| 5 | Updates at home (ask Person A) | *"While [Person B] was shopping, how did you know what was happening?"* | *"Did you notice the light or small screen? Would that help, get ignored, or annoy you compared with a phone notification?"* |
+| 6 | Sharing | *"Everyone saw the same list, requests and summary. How did that feel?"* | *"Is there anything you wouldn't want your housemates to see?"* |
+| 7 | Overall | *"If your household kept one part of NutriCart and lost the rest, what would you keep, and why?"* | *"What would stop your house actually using this week to week?"* |
 
 ## What we record (one sheet per group)
 
-| Group | Date | Facilitator | Who (codes) | Lives with others? | Said it's for… | Got stuck at… | Used Ask home? | Texted instead? | Cost split reaction | Best quote | Change to make |
+| Group | Date | Facilitator | Who (codes) | Lives with others? | Said it's for… | Got stuck at… | Used Ask home? | Texted instead? | Noticed light/screen? | Best quote | Change to make |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | G-01 | | | G01-P1, G01-P2 | | | | | | | | |
 
