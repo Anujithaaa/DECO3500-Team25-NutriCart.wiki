@@ -65,7 +65,7 @@ Our samples were small, qualitative and mostly people we could reach, and we did
 | Aman Kushwaha (Project Management Lead) | Plan, charter, task board and stand-up records; synthesis; repo de-identification; evaluation plan and session G-02; pitch and tradeshow pack |
 | James Olbes (Design & Prototyping Lead) | Shadowing session; physical prototypes (v2 cardboard, v3 housings); backend and Expo Cart Unit (v0.1–v0.2) |
 | Anujitha Fernando (Technical & Dev Lead) | GitHub repo set-up; integration and multi-device testing of v3; poster layout and printing |
-| Kenan Chu (Documentation & Theory Lead) | Physical prototypes; interview protocol synthesis; personas and scenarios; research archive and README; app-v2 redesign (Hub + Expo Cart Unit); session G-01; WIKI and final PDF |
+| Kenan Chu (Documentation & Theory Lead) | Physical prototypes; interview protocol synthesis; personas and scenarios; research archive and README; app-v2 redesign (Hub + Expo Cart Unit); session G-01; frontend for Home hub and cart unit; WIKI and final PDF |
 
 We shared 23 research and testing sessions; the [evidence register](https://github.com/Anujithaaa/DECO3500-Team25-NutriCart/wiki/User-Research#6-evidence-register) shows who ran each.
 
